@@ -1,5 +1,3 @@
-<!-- TODO(coordinator): replace the three badge URLs below with the live
-     make.fun badge URLs for this entry once the GitHub repo is created. -->
 [![Rank](https://make.fun/c/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/badge/rank.svg)](https://make.fun/c/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
 [![Reward](https://make.fun/c/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/badge/reward.svg)](https://make.fun/c/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
 [![Competition](https://make.fun/c/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52/badge.svg)](https://make.fun/c/u-akun-cuan-first-note-badge-presentation-sprint-43a29b52)
